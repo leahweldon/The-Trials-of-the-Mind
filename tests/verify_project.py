@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Static integrity checks for the original Twine source and published assets.
+"""Static checks on the Twine source, the compiled game and its media.
 
-No third-party packages required. This does not substitute for browser gameplay tests.
+Uses only the standard library. tests/play_through.py plays the game in a browser.
 """
 from pathlib import Path
 import re
@@ -26,8 +26,7 @@ def target(link):
 broken = [(link,target(link)) for link in wiki if target(link) not in name_set]
 assert not broken, "Unknown wiki targets: " + repr(broken[:10])
 
-# Only inspect references with concrete local paths. Programmatically assembled
-# paths and external URLs require separate runtime/manual tests.
+# Local image and audio paths written in the source must exist.
 refs = set(re.findall(r"(?:\./)?(?:images|music)/[A-Za-z0-9_.()-]+\.(?:png|jpg|jpeg|mp3|wav)", SOURCE, flags=re.I))
 missing = [p for p in sorted(refs) if not (ROOT / p.lstrip('./')).is_file()]
 assert not missing, "Missing media references: " + repr(missing)
@@ -46,4 +45,3 @@ print(f"PASS: {len(names)} source declarations and {len(compiled)} matching comp
 print(f"PASS: {len(wiki)} resolved wiki links")
 print(f"PASS: {len(refs)} referenced media paths exist")
 print(f"PASS: {assets['images']} images; {assets['music']} audio files; compiled HTML present")
-print("NOTE: font binaries are intentionally omitted, and end-to-end gameplay is not verified")

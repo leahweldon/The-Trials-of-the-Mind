@@ -1,31 +1,32 @@
-# Source provenance and publication decisions
+<sub>[← Back to the README](../README.md)</sub>
 
-## Original source
+# Provenance
 
-This package was assembled from a retained snapshot of the group's 2024 Twine game. The archive contained `Home.twee`, `index.html`, image, audio and font directories, plus an embedded Git metadata directory and macOS-generated artifacts.
+## Source
 
-## Copied unchanged
+This repository holds the team's finished 2024 game: the Twine source (`Home.twee`), the compiled game (`index.html`), and its 65 images and 10 audio files.
 
-- `Home.twee`
-- `index.html`
-- All non-hidden files in `images/` (65)
-- All non-hidden files in `music/` (10)
+## Changes since the 2024 version
 
-The SHA-256 checksums of the above files match the byte sequences found in the source ZIP. A manifest accompanies this package.
+Three one-line corrections, made in both `Home.twee` and `index.html`:
+
+- `ReportingSuccess` plays the `success` sound (the name was misspelt).
+- `WaterfallDiscovery` closes its `<<audio>>` macro.
+- The `thinking` track points to `thinking.mp3`.
+
+Nothing else in the game, its art or its audio has changed.
+
+## Added for GitHub
+
+- The README, these notes, the story map and the screenshots.
+- The two test suites in `tests/` and the GitHub Actions workflow that runs them.
+- [`SHA256SUMS.txt`](SHA256SUMS.txt), checksums for the game files.
+- `.gitignore`, and `.nojekyll` so GitHub Pages serves the game as it is.
 
 ## Not included
 
-- The extracted `.git/` directory and its commit/remote metadata: this publication does not transplant repository history.
-- `.DS_Store`, `__MACOSX/` and resource-fork metadata: operating-system artifacts not required by the project.
-- Original font binaries: see the [asset and licensing review](ASSET-AND-LICENSING.md).
+The custom font files (see [ASSET-AND-LICENSING.md](ASSET-AND-LICENSING.md)), the team's original Git metadata, and macOS system files.
 
-## Added for publication
+## Authors
 
-- This repository's README and documentation.
-- Cropped screenshots from a render of the original compiled game, with no modification to game source or media.
-- A standard-library static validation script and checksum manifest.
-- `.gitignore` and `.nojekyll` for maintainability and GitHub Pages compatibility.
-
-## Attribution
-
-The work is jointly authored by Leah Weldon, Anthony Rowe, Aoife Hayes, Holly Kennelly, Yuuv Jauhari and Rishi R. Kataria. The submitted group report supplies the roles documented in [CONTRIBUTORS.md](CONTRIBUTORS.md).
+Leah Weldon, Anthony Rowe, Aoife Hayes, Holly Kennelly, Yuuv Jauhari and Rishi R. Kataria. See [CONTRIBUTORS.md](CONTRIBUTORS.md).

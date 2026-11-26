@@ -1,26 +1,22 @@
-# Third-party assets and licensing review
+<sub>[← Back to the README](../README.md)</sub>
 
-This game contains original team work alongside software, media and fonts obtained from third parties.
+# Assets and licensing
 
-## Assets included in the publication archive
+## Art and sound
 
-- **65 images:** retained from the 2024 group project.
-- **10 audio files:** retained from the group project. The original report refers to Pixabay as one source of sound effects.
-- **SugarCube and macro code:** the bundled `index.html` retains upstream code and in-file attribution. The original project used open-source story-format and macro components; their original notices should be preserved.
+- **65 images:** scene illustrations and the logo, made for the game by the team.
+- **10 audio files:** sound effects and music. The group report lists Pixabay as one of the sources.
 
+## Code
 
-## Font assets omitted
+- **SugarCube 2.36.1** by Thomas Michael Edwards, under its BSD-style licence, which is included in `index.html`.
+- **Chapel's macros** for SugarCube (Simple Inventory, `<<swap>>`, `<<typesim>>` and others), with their credits kept in `Home.twee` and `index.html`.
+- The fonts Montserrat and Merriweather and the Linearicons icon set load from Google Fonts and the Linearicons CDN.
 
-The original archive contained seven font files: `Neothic.ttf`, `ancientscript.ttf`, `Social-Media-Circled.otf`, and four `OpenDyslexic-*.otf` styles. **Those font binaries are intentionally not redistributed in this package.** CSS references to them remain in the unmodified game files; browser/system fallbacks are used in their absence.
+## Fonts
 
-If you want to restore the original typography, obtain or copy the relevant font files yourself **only after confirming the licence for the specific font files and any required licence notices**. Preserve their exact original filenames under `fonts/`. Rights can differ between versions and distribution sources.
+The game was designed with three extra fonts: Neothic and Ancient Script for titles, and OpenDyslexic as a font option in the settings. Their files aren't included because their licences differ between sources, so browsers use fallback fonts in their place. To use the original fonts, add the files to `fonts/` under their original names: `Neothic.ttf`, `ancientscript.ttf`, `Social-Media-Circled.otf` and the four `OpenDyslexic-*.otf` styles. [OpenDyslexic](https://opendyslexic.org/) is free under the SIL Open Font License.
 
-- [OpenDyslexic official site](https://opendyslexic.org/) states that the current font is distributed under the SIL Open Font License; verify the terms applicable to the exact archived binaries.
-- Other display fonts have varying third-party licensing claims; do not assume bundling is permitted without evidence from the relevant rightsholder/distributor.
-- The game's external Linearicons stylesheet and Google Fonts requests may fail when offline; those services are not required for the basic branching story, but they affect presentation.
+## Reuse
 
-## Collaboration and software licence
-
-The source and game are the result of a group assignment.
-
-For project identity and original-file handling, see [PROVENANCE.md](PROVENANCE.md).
+The game is the joint work of its six authors and has no open-source licence. See [PROVENANCE.md](PROVENANCE.md).

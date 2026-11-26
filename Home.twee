@@ -794,7 +794,7 @@ You compile a report of your findings, ready to share with those who can further
 [[Submit the report to a scholarly council.->AcademicAndPersonalGrowthEnding]]
 [[Keep the report confidential for personal advantage.->IsolatedScholarEnding]]
 
-<<image "./images/image29.jpg">><<audio "succcess" play>>
+<<image "./images/image29.jpg">><<audio "success" play>>
 
 
 :: RiddleFailure [34] {"position":"1250,725","size":"100,100"}
@@ -896,7 +896,7 @@ The note advises trusting not just your eyes but also the sounds with the forest
 <<cacheaudio "startscreen" "./music/startscreen.mp3">>
 <<cacheaudio "whisper" "./music/whisper.mp3">>
 <<cacheaudio "suspense" "./music/suspense.mp3">>
-<<cacheaudio "thinking" "./music/suspense.mp3">>
+<<cacheaudio "thinking" "./music/thinking.mp3">>
 <<cacheaudio "crush" "./music/crush.mp3">>
 <<cacheaudio "success" "./music/success.mp3">>
 <<cacheaudio "forest" "./music/forest.mp3">>
@@ -1081,7 +1081,7 @@ Following the sound of water leads you to a breathtaking waterfall with hidden s
 [[Decipher the symbols.->SymbolDeciphering]]
 [[Collect water samples.->WaterSampleAnalysis]]
 
-<<image "./images/image17.jpg">><<audio "waterfall" play
+<<image "./images/image17.jpg">><<audio "waterfall" play>>
 
 
 :: WisdomApplication [15] {"position":"800,3325","size":"100,100"}
